@@ -1,0 +1,6 @@
+[mcp_servers.example]
+command = "node"
+args = ["server.js"]
+
+[mcp_servers.example.env]
+API_TOKEN = "${API_TOKEN}"

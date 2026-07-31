@@ -1,0 +1,13 @@
+{
+  // Synthetic VS Code MCP client fixture.
+  "servers": {
+    "example": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["server.js"],
+      "env": {
+        "API_TOKEN": "${env:API_TOKEN}"
+      }
+    }
+  }
+}
